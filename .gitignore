@@ -1,0 +1,12 @@
+*.zip
+*.exe
+*.pptx
+*.png
+*.jpg
+*.jpeg
+ml-data*
+text.zip
+files.zip
+Claude\ Setup.exe
+.env
+notepad\ .env.txt
